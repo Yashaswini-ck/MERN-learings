@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>js</title>
+  </head>
+  <body>
+    <script>
+      let max = prompt('Enter Max number to play "Guess the Random nmber"');
+
+      let guess = prompt("Enter ur guess ;)");
+
+      let random = Math.floor(Math.random() * max) + 1;
+
+      while (true) {
+        if (guess == random) {
+          console.log(`Congratulations! The number is ${random}, Your GUESS is correct :)` );
+          break;
+        } else if (guess < random) {
+          guess = prompt("Please try again :(  Hint: You entered small number");
+        } else if (guess > random) {
+          guess = prompt("Please try again :( Hint: You entered large number");
+        }
+      }
+    </script>
+  </body>
+</html>
